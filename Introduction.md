@@ -1,1 +1,1 @@
-Test test
+Maybe some introductory words for how to use and navigate through the wiki
