@@ -1,0 +1,1 @@
+General points mentioning the different possible mechanisms we can then link to their dedicated page
