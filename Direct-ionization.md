@@ -1,1 +1,0 @@
-Details about direct ionization
