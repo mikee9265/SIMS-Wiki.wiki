@@ -1,6 +1,6 @@
 | In  | Out | Technique(s) | Principles at work | Why surface sensitive |
 |-----|-----|--------------|--------------------|-----------------------|
-X-rays | Electrons | XPS/ESCA | Electrons of characteristic energy are emitted when they are ejected from atoms by absorption of X-rays. | Electrons lose their distinct energies when emitted at depth.|
+X-rays | Electrons | [XPS/ESCA](https://github.com/mikee9265/SIMS-Wiki/wiki/XPS-ESCA) | Electrons of characteristic energy are emitted when they are ejected from atoms by absorption of X-rays. | Electrons lose their distinct energies when emitted at depth.|
 Electrons | Electrons | Auger | Electrons of characteristic energy are emitted when excited atoms with missing core electrons relax. | Electrons lose their distinct energies when emitted at depth.
 Primary X-rays | Secondary X-rays | TXRF | X-rays of characteristic energy are emitted when excited atoms with missing electrons relax. | Below a critical angle, X-rays reflect from a surface without much penetration, so all the fluorescence occurs at the surface |
 Primary X-rays | Primary X-rays | XRR | The oscillations in X-ray intensity as a function of the reflected angle are modeled to reveal layer thickness and density. | The method can measure the thickness of very thin layers assuming they differ in density, including the topmost layer.
