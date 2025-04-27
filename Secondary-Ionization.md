@@ -47,7 +47,8 @@ Just as metal cationization may be the result of autoionization resulting during
 In order for the excited molecule to have a significant lifetime, it needs to be in a “triplet” excited state so that relaxation is slow. Since this is only likely for a subset of molecules found in SIMS spectra, this process likely has applicability only for specific cases. In this it is akin to the process that produces phosphorescence.
 
 As always, the matrix affects the efficiency of intact molecular desorption in an ion impact. A matrix that can transfer energy from the site of an inelastic collision to the molecule leaving the surface to be excited might be expected to provide significant enhancement to this process.
-## 4.2.3 Electron Transfer Between Molecule and Sample
+
+## Electron Transfer Between Molecule and Sample
 
 Atomic secondary ions are known to form after an initial release from the surface via the sputter process by electron transfer between the leaving atom and the sample. This process is as likely for organic molecules as it is for atoms. Ionizing radiation, including atomic and small cluster bombardment, will ionize the sample. Electron transfer is then all it takes to create ions out of molecules leaving the sample. The initial result will be the creation of a singly charged radical ion, but given the collisions that are likely to take place as the molecule leaves the surface, the radical will often be eliminated via hydrogen extraction (either from or to the nascent ion) or fragmentation.
 
