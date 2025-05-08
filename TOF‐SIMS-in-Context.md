@@ -197,16 +197,6 @@ So with all this going for it, what else do you need besides a TOF-SIMS in your 
 
 It is a fact that there are enough applications for TOF-SIMS that most labs should have, or at least have access to, one. It is also a fact that TOF-SIMS is far from the single surface analysis tool for all occasions.
 
-# 1.5 The Scope of This Wiki
-
-This text provides the basis for the use of the TOF-SIMS technique, not including the type of instrument specific training needed to actually operate the equipment. Particular attention is paid to matters of data interpretation and the details of proper analysis planning. A guide to commercial instruments is discussed to the degree that the choice of one or the other affects the course of the investigation as you undertake it with one or the other of the instruments available as of this writing. The volume touches upon advanced (largely statistical) methods for data analysis, but by no means presents an exhaustive treatment of this topic. Similarly, a good deal is said about the sputter process and the various ion formation mechanisms, but the intent of this is to inform the budding analyst rather than to represent an exhaustive survey of the topic. The use of cluster ions is discussed. Organic depth profiling is mentioned, along with 3D imaging of organic samples, but the topic is only touched on briefly. The field is underpinned by static SIMS data interpretation methods, which are covered extensively in this volume.
-
-TOF-SIMS is placed in the context of the information that can be gleaned by other means in a well-stocked analytical laboratory. Examples of problem solving conducted with the use of TOF-SIMS in this wiki are as likely to include the use of other analytical methods as not.
-
-This volume does not attempt, in any way, to address the history of the TOF-SIMS technique. No attempt is made to do a complete survey of the applications of TOF-SIMS. Inorganic depth profiling, a field into which TOF-SIMS has increasingly encroached, is not discussed in this volume. Detailed discussions of the fundamental physics behind sputtering is considered briefly, and the wonderful variety of papers containing molecular dynamics simulations of the sputter event is barely touched upon.
-
-Within these self-imposed limitations, this text is intended to prepare the reader to understand when TOF-SIMS will be useful, what other methods should be used in conjunction with this technique, how to plan the analysis, and how to interpret the data.
-
 # References
 
 #### Benninghoven, A., H.W. Werner, and F.G. Rudenauer. 1986. Secondary Ion Mass Spectrometry: Basic Concepts, Instrumental Aspects, Applications. New York: Wiley Interscience.
