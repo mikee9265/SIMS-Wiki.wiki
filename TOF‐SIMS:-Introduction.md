@@ -1,4 +1,4 @@
-# TOF-SIMS Basics
+## TOF-SIMS Basics
 
 Pulse the primary ion beam. The primary ion beam must be accelerated to a uniform energy and then filtered so that the ions all have the same mass, and will therefore arrive at the sample all at the same time. Each pulse of primary ions will produce a pulse of secondary ions resulting from the impact of the primary ions with the surface. As it turns out, the energies of the emitted secondary ions will all be fairly low, mostly less than 100 eV for the atomic ions, less than 10 eV for cluster and organic fragments, and even less for molecular ions. Apply an acceleration voltage to all of the secondary ions, in the process accelerating them towards the detector. Capture the time of arrival at the detector relative to the initial primary ion pulse for each secondary ion. The result is a TOF-SIMS spectrum.
 
