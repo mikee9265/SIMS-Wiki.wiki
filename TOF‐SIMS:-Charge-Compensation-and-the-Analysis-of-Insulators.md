@@ -1,5 +1,3 @@
-# 3.3 Charge Compensation and the Analysis of Insulators
-
 Ionizing radiation produces a charge in insulators that is not quickly dissipated without assistance. If the potential at the sample surface is not controlled, the extraction of secondary ions cannot be adequately controlled. TOF-SIMS analysis of insulators thus requires an added effort over the analysis of reasonably conducting samples.
 
 Because pulsed primary ion currents are low, not a lot of conductivity is needed to make TOF-SIMS analysis possible without added measures. Many glasses, for example, can be analyzed without added charge compensation because the ionic conduction available in those materials is sufficient. Similarly, semiconductors rarely pose a problem. In fact, many surfaces that would be difficult to analyze by Auger, or without a coating by SEM, can be analyzed with little difficulty by TOF-SIMS.
