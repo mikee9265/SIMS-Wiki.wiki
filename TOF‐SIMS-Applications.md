@@ -81,7 +81,7 @@ Source: The results are presented here courtesy of the Dow Chemical Corporation.
 
 There are multiple causes for reduced adhesion. The presence of PDMS from a silicone-based transfer liner is one, while this figure shows that inhomogeneity of the surfactant is another.
 
-#### Figure:  Negative ion image of the 325 amu surfactant anion from analysis of the adhesive label whose spectrum was shown in the [figure above]() with its peel strength of 115 g/in.
+#### Figure:  Negative ion image of the 325 amu surfactant anion from analysis of the adhesive label whose spectrum was shown in the [figure above](https://github.com/mikee9265/SIMS-Wiki/wiki/TOF%E2%80%90SIMS-Applications#figure--negative-ion-spectra-of-the-surfaces-of-three-different-adhesive-labels-all-of-which-use-the-same-adhesive-with-their-peel-strength-values-listed) with its peel strength of 115 g/in.
 
 ![image](https://github.com/user-attachments/assets/2ba7ab73-5d64-4d3e-9475-6fd78eb4802b)
 
