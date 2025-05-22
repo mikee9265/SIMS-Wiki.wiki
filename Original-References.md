@@ -1,16 +1,16 @@
  # Chapter 1 References
 
-#### Benninghoven, A., H.W. Werner, and F.G. Rudenauer. 1986. Secondary Ion Mass Spectrometry: Basic Concepts, Instrumental Aspects, Applications. New York: Wiley Interscience.
+#### Benninghoven, A., H.W. Werner, and F.G. Rudenauer. 1986. Secondary Ion Mass Spectrometry: Basic Concepts, Instrumental Aspects, Applications. New York: Wiley Interscience.  https://doi.org/10.1002/sia.740100811
 
-#### Briggs, D. and J. T. Grant. 2003. Surface Analysis by Auger and X-ray Photoelectron Spectroscopy. Chichester, UK:IM Publications.
+#### Briggs, D. and J. T. Grant. 2003. Surface Analysis by Auger and X-ray Photoelectron Spectroscopy. Chichester, UK:IM Publications.  https://doi.org/10.1002/sia.2005
 
-#### Hockett, R.S. 1995. “Total Reflection X-Ray Fluorescence (TXRF).” Materials Research Society Symposium Proceedings 354, pp. 377–88.
+#### Hockett, R.S. 1995. “Total Reflection X-Ray Fluorescence (TXRF).” Materials Research Society Symposium Proceedings 354, pp. 377–88.  https://doi.org/10.1557/proc-354-377
 
-#### Hu, H., L. Zhang, and J. He. 2013. “Application of Nano-Scale Secondary Ion Mass Spectrometry to Microbial Ecology Study.” Shengtai Xuebao 33, no. 2, pp. 348–57. doi:10.5846/stxb201111301826
+#### Hu, H., L. Zhang, and J. He. 2013. “Application of Nano-Scale Secondary Ion Mass Spectrometry to Microbial Ecology Study.” Shengtai Xuebao 33, no. 2, pp. 348–57. doi:10.5846/stxb201111301826  https://doi.org/10.5846/stxb201111301826
 
-#### Mahoney, C.M. 2013. Cluster Secondary Ion Mass Spectrometry: Principles and Applications. Hoboken, NJ: John Wiley & Sons, Inc.
+#### Mahoney, C.M. 2013. Cluster Secondary Ion Mass Spectrometry: Principles and Applications. Hoboken, NJ: John Wiley & Sons, Inc.  https://doi.org/10.1002/9781118589335.ch1
 
-#### [Mathurin, J., A. Deniset-Besseau, D. Bazin, E. Dartois, M. Wagner, A. Dazzi 2022. "Photothermal AFM-IR spectroscopy and imaging: Status, challenges, and trends". J. Appl. Phys. 7 January 2022; 131 (1): 010901.](https://pubs.aip.org/aip/jap/article/131/1/010901/2836246/Photothermal-AFM-IR-spectroscopy-and-imaging)
+#### Mathurin, J., A. Deniset-Besseau, D. Bazin, E. Dartois, M. Wagner, A. Dazzi 2022. "Photothermal AFM-IR spectroscopy and imaging: Status, challenges, and trends". J. Appl. Phys. 7 January 2022; 131 (1): 010901.(https://pubs.aip.org/aip/jap/article/131/1/010901/2836246/Photothermal-AFM-IR-spectroscopy-and-imaging)  https://doi.org/10.1063/5.0063902
 
 #### Rabalais, J.W. 2002. Principles and Applications of Ion Scattering Spectrometry: Surface Chemical and Structural Analysis. Hoboken, NJ: John Wiley & Sons.
 
