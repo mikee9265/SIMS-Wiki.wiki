@@ -161,34 +161,3 @@ The static SIMS limit and the limitations of analysis in the near static SIMS re
 For many years, the primary ion gun of choice has been the LMIG (Liquid Metal Ion Gun) due to its brightness and the ability to get small spots with it for imaging applications. Ga<sup>+</sup> was the original species used with this ion source, and, in fact, is still the beam of choice used in Focused Ion Beam tools used for TEM and other sample preparation applications. It was clear, early on though, that the relative molecular fragment and molecular ion yield for this ion was poor relative to ion beams with higher mass projectiles. While Ar<sup>+</sup> ion sources have never had decent spot sizes, the spectra from these heavier ions were clearly superior for organic analyses. Thus there has been an ongoing effort to find higher mass projectiles for the LMIG. After Ga, In was tried for a time, followed by Au, and finally Bi. Au and Bi sources produce a variety of ions, not just the atomic species, but also cluster ions. It was an immediate empirical observation that the cluster ions promote the formation of many molecular fragment and molecular ions. Au and Bi are similar in mass, but it turns out the proportion of Bi clusters emitted from a Bi source is higher than the proportion of Au clusters emitted from a Au source. In TOF-SIMS instruments, the most popular ion source in use today is the Bi source. With its combination of having a relatively high percentage of emissions from that source and producing excellent secondary ion yields, the most popular primary ion species in use is likely the Bi<sub>3</sub><sup>+</sup> ion. The use of this species has greatly reduced the size of features that can be successfully analyzed before the damage is large enough to eliminate molecular signals.
 
 The larger the cluster size, the lower the energy of impact of each of the atoms within each cluster, the greater the tendency for the damage produced during each impact to be removed with each impact ([Mahoney 2013](https://github.com/mikee9265/SIMS-Wiki/wiki/1.-TOF%E2%80%90SIMS-in-Context#mahoney-cm-2013-cluster-secondary-ion-mass-spectrometry-principles-and-applications-hoboken-nj-john-wiley--sons-inc)). Thus ion clusters as small as SF<sub>5</sub><sup>+</sup> have been shown to be used well beyond the static SIMS limit and still produce spectra with molecular fragments and ions. At the other extreme, massive large ion cluster beams (GCIB) can be used with most organic samples to etch those samples with hardly an effect on the SIMS spectra except those caused by the change in composition within those samples as a function of depth. The use of these cluster ions thus allows complete consumption of the surface for analysis and permits analysis in depth that was formerly only possible with elemental analysis methods.  Unfortunately, with their very low energy per atom, large cluster ion beams are not a form of ionizing radiation, and so many [mechanisms for ion formation](https://github.com/mikee9265/SIMS-Wiki/wiki/TOF%E2%80%90SIMS:--Secondary-Ion-Formation#ionization) are eliminated when using these beams ([Mahoney book](https://github.com/mikee9265/SIMS-Wiki/wiki/1.-TOF%E2%80%90SIMS-in-Context#mahoney-cm-2013-cluster-secondary-ion-mass-spectrometry-principles-and-applications-hoboken-nj-john-wiley--sons-inc)).  Furthermore, these ion beams are hard to focus, so imaging becomes problematic.  Thus a very common analysis mode uses a GCIB to etch the sample coupled with a Bi<sub>3</sub><sup>+</sup> beam for the higher resolution higher sensitivity analysis.  The trade off, of course, is a loss of sesitivity brought about by the fact that when the GCIB is etching the sample no secondary ions are collected.
-
-# References
-
-#### Benninghoven, A., H.W. Werner, and F.G. Rudenauer. 1986. Secondary Ion Mass Spectrometry: Basic Concepts, Instrumental Aspects, Applications. New York: Wiley Interscience.
-
-#### Briggs, D. and J. T. Grant. 2003. Surface Analysis by Auger and X-ray Photoelectron Spectroscopy. Chichester, UK:IM Publications.
-
-#### Hockett, R.S. 1995. “Total Reflection X-Ray Fluorescence (TXRF).” Materials Research Society Symposium Proceedings 354, pp. 377–88.
-
-#### Hu, H., L. Zhang, and J. He. 2013. “Application of Nano-Scale Secondary Ion Mass Spectrometry to Microbial Ecology Study.” Shengtai Xuebao 33, no. 2, pp. 348–57. doi:10.5846/stxb201111301826
-
-#### Mahoney, C.M. 2013. Cluster Secondary Ion Mass Spectrometry: Principles and Applications. Hoboken, NJ: John Wiley & Sons, Inc.
-
-#### [Mathurin, J., A. Deniset-Besseau, D. Bazin, E. Dartois, M. Wagner, A. Dazzi 2022. "Photothermal AFM-IR spectroscopy and imaging: Status, challenges, and trends". J. Appl. Phys. 7 January 2022; 131 (1): 010901.](https://pubs.aip.org/aip/jap/article/131/1/010901/2836246/Photothermal-AFM-IR-spectroscopy-and-imaging)
-
-#### Rabalais, J.W. 2002. Principles and Applications of Ion Scattering Spectrometry: Surface Chemical and Structural Analysis. Hoboken, NJ: John Wiley & Sons.
-
-#### Sarid, D. 1994. Scanning Force Microscopy: With Applications to Electric, Magnetic and Atomic Forces. Revised Edition. Oxford Series in Optical and Imaging Sciences. New York: Oxford University Press.
-
-#### Spiga, D. 2008. “Extraction of Multilayer Coating Parameters from X-Ray Reflectivity Data.” In Modern Developments in X-Ray and Neutron Optics. Vol. 137 of Springer Series in Optical Sciences, 233–52. Springer Berlin Heidelberg
-
-#### Stevie, F.A. 2015. “Inorganic Depth Profiling Using Secondary Ion Mass Spectrometry.” In Analysis and Characterization of Technological and Engineering Materials. New York: Momentum Press.
-
-#### Wiedenbeck, M. 2010. “GGR Biennial Review: Key Advances in Secondary Ion Mass Spectrometry in the Geological Sciences during the Period 2008–2009.” Geostandards and Geoanalytical Research 34, no. 4, pp. 387–94. doi:10.1111/j.1751-908X.2010.00933.
-
-#### Wiesendanger, R., and H.-J. Guentherodt, eds. 1996. Scanning Tunneling Microscopy. III. Theory of STM and Related Scanning Probe Methods. Berlin: Springer.
-
-#### Wolstenholm, J. 2015. “Auger Electron Spectroscopy: Practical Application to Materials Analysis and Characterization of Surfaces, Interfaces and Thin Films.” In Analysis and Characterization of Technological and Engineering Materials. New York: Momentum Press.
-
-#### Yang, H., ed. 2014. Atomic Force Microscopy (AFM): Principles, Modes of Operation and Limitations. Nova Science Publishers, Inc.
-
