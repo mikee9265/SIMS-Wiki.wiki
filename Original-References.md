@@ -12,19 +12,20 @@
 
 #### Mathurin, J., A. Deniset-Besseau, D. Bazin, E. Dartois, M. Wagner, A. Dazzi 2022. "Photothermal AFM-IR spectroscopy and imaging: Status, challenges, and trends". J. Appl. Phys. 7 January 2022; 131 (1): 010901.(https://pubs.aip.org/aip/jap/article/131/1/010901/2836246/Photothermal-AFM-IR-spectroscopy-and-imaging)  https://doi.org/10.1063/5.0063902
 
-#### Rabalais, J.W. 2002. Principles and Applications of Ion Scattering Spectrometry: Surface Chemical and Structural Analysis. Hoboken, NJ: John Wiley & Sons.
+#### Rabalais, J.W. 2002. Principles and Applications of Ion Scattering Spectrometry: Surface Chemical and Structural Analysis. Hoboken, NJ: John Wiley & Sons.  https://doi.org/10.1021/ja025336i
 
-#### Sarid, D. 1994. Scanning Force Microscopy: With Applications to Electric, Magnetic and Atomic Forces. Revised Edition. Oxford Series in Optical and Imaging Sciences. New York: Oxford University Press.
+#### Sarid, D. 1994. Scanning Force Microscopy: With Applications to Electric, Magnetic and Atomic Forces. Revised Edition. Oxford Series in Optical and Imaging Sciences. New York: Oxford University Press.  https://doi.org/10.1002/jemt.1070320311
 
-#### Spiga, D. 2008. “Extraction of Multilayer Coating Parameters from X-Ray Reflectivity Data.” In Modern Developments in X-Ray and Neutron Optics. Vol. 137 of Springer Series in Optical Sciences, 233–52. Springer Berlin Heidelberg
+#### Spiga, D. 2008. “Extraction of Multilayer Coating Parameters from X-Ray Reflectivity Data.” In Modern Developments in X-Ray and Neutron Optics. Vol. 137 of Springer Series in Optical Sciences, 233–52. Springer Berlin Heidelberg  https://doi.org/10.1007/978-3-540-74561-7_16
 
-#### Stevie, F.A. 2015. “Inorganic Depth Profiling Using Secondary Ion Mass Spectrometry.” In Analysis and Characterization of Technological and Engineering Materials. New York: Momentum Press.
+#### Stevie, F.A. 2015. “Inorganic Depth Profiling Using Secondary Ion Mass Spectrometry.” In Analysis and Characterization of Technological and Engineering Materials. New York: Momentum Press.  
 
-#### Wiedenbeck, M. 2010. “GGR Biennial Review: Key Advances in Secondary Ion Mass Spectrometry in the Geological Sciences during the Period 2008–2009.” Geostandards and Geoanalytical Research 34, no. 4, pp. 387–94. doi:10.1111/j.1751-908X.2010.00933.
+#### Wiedenbeck, M. 2010. “GGR Biennial Review: Key Advances in Secondary Ion Mass Spectrometry in the Geological Sciences during the Period 2008–2009.” Geostandards and Geoanalytical Research 34, no. 4, pp. 387–94. doi:10.1111/j.1751-908X.2010.00933.  https://doi.org/10.1111/j.1751-908x.2010.00933.x
 
-#### Wiesendanger, R., and H.-J. Guentherodt, eds. 1996. Scanning Tunneling Microscopy. III. Theory of STM and Related Scanning Probe Methods. Berlin: Springer.
+#### Wiesendanger, R., and H.-J. Guentherodt, eds. 1996. Scanning Tunneling Microscopy. III. Theory of STM and Related Scanning Probe Methods. Berlin: Springer.  https://doi.org/10.1007/978-3-642-80118-1
 
 #### Wolstenholm, J. 2015. “Auger Electron Spectroscopy: Practical Application to Materials Analysis and Characterization of Surfaces, Interfaces and Thin Films.” In Analysis and Characterization of Technological and Engineering Materials. New York: Momentum Press.
+Other ref: https://doi.org/10.31399/asm.hb.v10.a0006657
 
 #### Yang, H., ed. 2014. Atomic Force Microscopy (AFM): Principles, Modes of Operation and Limitations. Nova Science Publishers, Inc.
 
