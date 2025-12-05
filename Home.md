@@ -1,6 +1,6 @@
 Welcome to the SIMS wiki sponsored by the NA-SIMS Society!
 
-Currently this wiki covers TOF-SIMS including applications, instrumentation, Data interpretation and more.  In the future, the intention is to expand this wiki to cover all aspects of SIMS theory and practice.  If you are interested in [contributing](https://github.com/mikee9265/SIMS-Wiki/wiki/SIMS-Wiki-Author-Guidelines), please contact Alan Spool (alan@thespools.net) and Michael Eller (mjeller@olemiss.edu) about your proposed entries and in order to obtain editor access to the wiki.
+Currently this wiki covers TOF-SIMS including applications, instrumentation, data interpretation and more.  In the future, the intention is to expand this wiki to cover all aspects of SIMS theory and practice.  If you are interested in [contributing](https://github.com/mikee9265/SIMS-Wiki/wiki/SIMS-Wiki-Author-Guidelines), please contact Alan Spool (alan@thespools.net) and Michael Eller (mjeller@olemiss.edu) about your proposed entries and in order to obtain editor access to the wiki.
 
 This resource can be used in any order as is typical for a wiki.  Choose your own adventure from the list of articles to the right.  On the other hand, a reader can take a more linear approach, treating the content as an online text, and to aid in that usage, an outline is provided below.
 
