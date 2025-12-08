@@ -12,7 +12,7 @@ Differences in the underlying nature of the surface being analyzed can cause lar
 
 <img width="429" height="85" alt="image" src="https://github.com/user-attachments/assets/e6decdee-95b3-40fd-a9d5-72867a2cb2f2" />
 
-#### Figure: Ion images from a 30 KeV Bi<sub>3</sub><sup>+</sup>) positive ion analysis of 20 KeV Ar<sub>~1000</sub> GCIB etched gold pads (first area) surrounded by alumina (data courtesy of Daniel Bilich, Western Digital).
+#### Figure: Ion images from a 30 KeV Bi<sub>3</sub><sup>+</sup>) positive ion analysis of 20 KeV Ar<sub>~1000</sub> GCIB etched gold pads (second area) surrounded by alumina (data courtesy of Daniel Bilich, Western Digital).
 
 <img width="428" height="85" alt="image" src="https://github.com/user-attachments/assets/3605333f-ab49-4c69-83b3-f4cf949d8f6a" />
 
