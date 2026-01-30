@@ -56,29 +56,25 @@ Large cluster primary ions such as Ar<sub>n</sub><sup>+</sup> where n is general
 
 This first set of possible ionization mechanisms requires ionizing radiation.  Note that all of these mechanisms initially lead to the formation of odd electron ions, with subsequent collisions producing the more commonly observed even electron ions.
 
-1. Direct ionization of a species leaving the surface can occur via collision with material moving up toward the surface. The direct results of this process are positively charged odd electron ions, as the direct impact would knock an electron out of the impacted species.
+1. [Direct ionization](https://github.com/mikee9265/SIMS-Wiki/wiki/TOF%E2%80%90SIMS:--Secondary-Ion-Formation#direct-ionization) of a species leaving the surface can occur via collision with material moving up toward the surface. The direct results of this process are positively charged odd electron ions, as the direct impact would knock an electron out of the impacted species.
 
-2. A neutral species sputtered via an inelastic collision can leave the surface electronically excited, and then lose an electron later. The direct results of this process are positively charged odd electron ions.
+2. A neutral species sputtered via an inelastic collision can leave the surface electronically excited, and then lose an electron later ([auto-ionization](https://github.com/mikee9265/SIMS-Wiki/wiki/TOF%E2%80%90SIMS:--Secondary-Ion-Formation#auto-ionization-of-excited-sputtered-molecules-and-fragments)). The direct results of this process are positively charged odd electron ions.
 
-3. Charges form within the sample as a result of inelastic collisions during the sputter event. Electrons can transfer between these points of charge near the sample surface and species leaving the surface.  The direct results of this process are odd electron ions of both polarities.
+3. Charges form within the sample as a result of inelastic collisions during the sputter event. [Electrons can transfer](https://github.com/mikee9265/SIMS-Wiki/wiki/TOF%E2%80%90SIMS:--Secondary-Ion-Formation#electron-transfer-between-molecule-and-sample) between these points of charge near the sample surface and species leaving the surface.  The direct results of this process are odd electron ions of both polarities.
 
-4. A leaving species can be ionized via impact with or capture of a secondary electron released due to another one of those inelastic collisions. The direct results of this process are odd electron ions of both polarities.
+4. A leaving species can be ionized via [impact with or capture of a secondary electron](https://github.com/mikee9265/SIMS-Wiki/wiki/TOF%E2%80%90SIMS:--Secondary-Ion-Formation#secondary-electron-impact-and-capture) released due to another one of those inelastic collisions. The direct results of this process are odd electron ions of both polarities.
 
 The second set of possible ionization mechanisms only require bonds to break and new associations to form.  These mechanisms never produce odd electron ions, although additional bond scission (for example, a second break in a polymer chain) that occurs homogeneously could produce an odd electron in the fragment.
 
-5. Heterogeneous bond scission will lead to charge separation and the formation of ions of both polarities. In the case of highly asymmetric bonds, this could be a source for species such as protons needed for process four here. The direct results of this process are even electron ions.
+5. [Heterogeneous bond scission](https://github.com/mikee9265/SIMS-Wiki/wiki/TOF%E2%80%90SIMS:--Secondary-Ion-Formation#heterogeneous-bond-scission) will lead to charge separation and the formation of ions of both polarities. In the case of highly asymmetric bonds, this could be a source for species such as protons needed for process four here. The direct results of this process are even electron ions.
 
-6. Cationization of a species leaving the surface can occur when it associates with a proton (protonation). The direct results of this process are even electron positively charged ions.
+6. Cationization of a species leaving the surface can occur when it associates with a proton ([protonation](https://github.com/mikee9265/SIMS-Wiki/wiki/TOF%E2%80%90SIMS:--Secondary-Ion-Formation#protonation)). The direct results of this process are even electron positively charged ions.
 
-7. Ionization of a species leaving the surface can occur via attachment to either a cation or an anion. The direct results of this process are even electron ions of either polarity.
+7. Ionization of a species leaving the surface can occur via [attachment to either a cation or an anion](https://github.com/mikee9265/SIMS-Wiki/wiki/TOF%E2%80%90SIMS:--Secondary-Ion-Formation#ion-attachment). The direct results of this process are even electron ions of either polarity.
 
-8. Cationization of a species leaving the surface can occur when it associates with a metal. The direct results of this process are positively charged even electron ions.
-
-As the nascent ions leave the surface, they can be neutralized. Electron transfer from the sample surface (more likely when the surface is completely conductive) neutralizes many atomic ions. Organic molecular ions and fragments, especially if they are in an excited state, may lose an electron to the surface. To the extent that the nascent ion can stabilize itself (for example, by H attachment to eliminate an odd electron) by a rearrangement or by loss of excess energy via fragmentation or photon loss, the ion will be more likely to survive. Most of these, though, require time. Electronic transitions are orders of magnitude faster than the motion of atoms and molecules. Also, the heavier the molecule, the slower it moves as it leaves the surface and the longer it is within electron transfer range. Ion survival probabilities may be nearly as important to the shaping of the TOF-SIMS spectrum as ion formation.
+8. Cationization of a species leaving the surface can occur when it [associates with a metal](https://github.com/mikee9265/SIMS-Wiki/wiki/TOF%E2%80%90SIMS:--Secondary-Ion-Formation#cationization-at-metal-surfaces). The direct results of this process are positively charged even electron ions.
 
 All of the ion formation processes can leave a vibrationally excited molecular ion, and that, along with the ionic and possibly radical nature of the ion can lead to further fragmentation. When the fragmentation is delayed, the process is known as metastable decay and leads to anomalous peaks or background in the spectrum, especially in reflectron based instruments.
-
-Some matrix effects enhance molecular ion formation via a solvation of the molecular ion followed by loss of the solvating matrix. The result cools the ion, lowering its internal temperature below the point at which it will fragment. The same molecule emitted from a solid surface without this solvation does not fare as well.
 
 In the following eight sections, each of the ionization processes mentioned earlier are explored in more detail.
 
@@ -163,3 +159,13 @@ Ionization can directly result in excitation of the affected molecule. It is not
 #### Figure: Energy diagram for an ionization process where bond lengths differ.
 
 #### <img width="441" alt="image" src="https://github.com/user-attachments/assets/011047f2-58ae-4bf9-9ed2-0f1e1c688f95" />
+
+# Secondary Ion Loss
+
+As the nascent ions leave the surface, they can be neutralized. Electron transfer from or to the sample surface (more likely when the surface is completely conductive) neutralizes many secondary ions. This phenomenon is particularly well documented for atomic ions.
+
+Organic molecular cationic ions and fragments, especially if they contain an odd electron and/or are in an excited state, may be neutralized by electron transfer from the surface.  Anions may lose an electron to the surface. 
+
+To the extent that the nascent ion can stabilize itself (for example, by H attachment to eliminate an odd electron) by a rearrangement or by loss of excess energy via fragmentation or photon loss, the ion will be more likely to survive. Some matrixes enhance molecular ion formation via a solvation of the molecular ion followed by loss of the solvating matrix. The process cools the ion, lowering its internal temperature below the point at which it will fragment. The same molecule emitted from a solid surface without this solvation does not fare as well.
+
+Most of these stabilizing processes, though, require time. Electronic transitions are orders of magnitude faster than the motion of atoms and molecules. Also, the heavier the molecule, the slower it is as it leaves the surface and the longer it is within electron transfer range. Ion survival probabilities may be nearly as important to the shaping of the TOF-SIMS spectrum as ion formation.
