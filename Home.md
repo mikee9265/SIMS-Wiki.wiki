@@ -30,7 +30,7 @@ This resource can be used in any order as is typical for a wiki.  Choose your ow
 
 [Interpresting Negative Ion Spectra](https://github.com/mikee9265/SIMS-Wiki/wiki/TOF%E2%80%90SIMS:--Interpreting-Negative-Ion-Spectra)
 
-[Secondary Ion Formation](https://github.com/mikee9265/SIMS-Wiki/wiki/TOF%E2%80%90SIMS:--Secondary-Ion-Formation)
+[Secondary Ion Formation and Loss](https://github.com/mikee9265/SIMS-Wiki/wiki/TOF%E2%80%90SIMS:--Secondary-Ion-Formation-and-Loss)
 
 [Data: Introduction, Information Content, and Retrospective Analysis](https://github.com/mikee9265/SIMS-Wiki/wiki/TOF%E2%80%90SIMS-Data:--Introduction,-Information-Content,-and-Retrospective-Analysis)
 
