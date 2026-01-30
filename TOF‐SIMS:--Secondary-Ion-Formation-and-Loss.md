@@ -170,4 +170,6 @@ Fragmentation is also a form of secondary ion loss, resulting in the formation o
 
 To the extent that the nascent ion can stabilize itself (for example, by H attachment to eliminate an odd electron) by a rearrangement or by loss of excess energy via fragmentation or photon loss, the ion will be more likely to survive. Some matrixes enhance molecular ion formation via a solvation of the molecular ion followed by loss of the solvating matrix. The process cools the ion, lowering its internal temperature below the point at which it will fragment. The same molecule emitted from a solid surface without this solvation does not fare as well.
 
-Most of these stabilizing processes, though, require time. Electronic transitions are orders of magnitude faster than the motion of atoms and molecules. Also, the heavier the molecule, the slower it is as it leaves the surface and the longer it is within electron transfer range. Ion survival probabilities may be nearly as important to the shaping of the TOF-SIMS spectrum as ion formation.
+Most of these stabilizing processes, though, require time. Electronic transitions are orders of magnitude faster than the motion of atoms and molecules. Also, the heavier the molecule, the slower it is as it leaves the surface and the longer it is within electron transfer range. 
+
+Ion survival probabilities may be nearly as important to the shaping of the TOF-SIMS spectrum as ion formation.
